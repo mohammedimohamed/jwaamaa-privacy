@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JWAAMAA (جوامع) — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for JWAAMAA (جوامع), package com.jwaamaa.app.">
+  <style>
+    :root {
+      --emerald-dark: #0a3824;
+      --emerald: #176b45;
+      --emerald-soft: #e9f4e9;
+      --gold: #c49a43;
+      --bg: #f5f7f5;
+      --surface: #ffffff;
+      --text: #191c1b;
+      --muted: #4b524e;
+      --border: #dbe5db;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(160deg, var(--emerald-dark), var(--emerald));
+      color: #fff;
+      padding: 2.5rem 1.25rem 2rem;
+      border-bottom: 4px solid var(--gold);
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f4d898;
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #e6f2eb;
+    }
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 4px 18px rgba(10, 56, 36, 0.05);
+    }
+    @media (min-width: 640px) {
+      article { padding: 2.25rem 2.5rem; }
+    }
+    nav {
+      background: var(--emerald-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+    nav strong {
+      display: block;
+      margin-bottom: 0.4rem;
+      color: var(--emerald-dark);
+      font-size: 0.9rem;
+    }
+    nav ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.25rem 1rem;
+      font-size: 0.92rem;
+    }
+    a { color: var(--emerald); }
+    a:hover { text-decoration: none; }
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.25rem;
+      color: var(--emerald-dark);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    ul { padding-left: 1.35rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg);
+      padding: 0.12em 0.35em;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 1.25rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">JWAAMAA &bull; جوامع &bull; com.jwaamaa.app</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 24, 2026 &nbsp;|&nbsp; Last updated: December 24, 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article>
+        <p>
+          This Privacy Policy explains how <strong>JWAAMAA (جوامع)</strong> (Android package
+          <code>com.jwaamaa.app</code>), provided by <strong>Mohamed Mohammedi</strong>,
+          handles information when you use the mobile application.
+        </p>
+
+        <nav aria-label="Table of contents">
+          <strong>Contents</strong>
+          <ul>
+            <li><a href="#overview">1. Offline-First &amp; No Account</a></li>
+            <li><a href="#local-data">2. Data Stored Locally</a></li>
+            <li><a href="#location">3. Location &amp; Routing Proxy</a></li>
+            <li><a href="#maps">4. OpenStreetMap &amp; Google Maps</a></li>
+            <li><a href="#sdks">5. Analytics, Ads &amp; Tracking</a></li>
+            <li><a href="#backup">6. Backups &amp; Data Deletion</a></li>
+            <li><a href="#contact">7. Contact</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="overview">1. Offline-First &amp; No Account</h2>
+        <p>
+          JWAAMAA is designed as an offline-first application and does not require you to create an account,
+          sign in, or provide your name, email address, or phone number.
+        </p>
+
+        <h2 id="local-data">2. Data Stored Locally on Your Device</h2>
+        <p>The following data is stored locally on your device and is not synced to a JWAAMAA cloud account:</p>
+        <ul>
+          <li><strong>Prayer records &amp; journal:</strong> Daily prayer logs and timing metadata stored in <code>user_data.sqlite</code>.</li>
+          <li><strong>Prayer reminder preferences:</strong> Enabled prayers, delay settings, postponed reminders, and optional saved prayer coordinates stored in <code>user_data.sqlite</code>.</li>
+          <li><strong>Favorites &amp; commune preferences:</strong> Saved mosques and declared/inferred communes used locally for search ordering.</li>
+          <li><strong>Application preferences:</strong> UI language and saved prayer city stored in Android <code>SharedPreferences</code>.</li>
+          <li><strong>Map tile cache:</strong> Tiles viewed during interactive map browsing are cached on-device (up to 40 MB) in the app cache directory.</li>
+        </ul>
+
+        <h2 id="location">3. Location Permission &amp; Routing Proxy</h2>
+        <p>
+          JWAAMAA requests optional foreground location permission (<code>ACCESS_COARSE_LOCATION</code> /
+          <code>ACCESS_FINE_LOCATION</code>) only when you use location-based features such as nearby mosque
+          search, prayer times, or route calculations. Background location permission is not requested.
+        </p>
+        <p>
+          When you request travel estimates/routes, JWAAMAA sends your foreground origin coordinates and
+          candidate mosque destination coordinates over HTTPS to the JWAAMAA Cloudflare routing proxy
+          (<code>https://masajidna-routing-proxy.dzairvoyages.workers.dev/v1/matrix</code>), which forwards
+          those coordinates to <strong>OpenRouteService (HeiGIT)</strong> to compute the route matrix.
+        </p>
+        <ul>
+          <li>The Cloudflare Worker hashes client IP and installation identifiers (truncated SHA-256) before passing them to its Durable Object for rate limiting.</li>
+          <li>Worker application logs record only event name, travel profile, destination count, and HTTP status — never raw coordinates or request bodies.</li>
+          <li>The Durable Object cache TTL is configured to 15 minutes (<code>900</code> seconds). This cache TTL is not a provider-wide retention guarantee for Cloudflare or OpenRouteService (HeiGIT).</li>
+        </ul>
+
+        <h2 id="maps">4. OpenStreetMap &amp; External Google Maps</h2>
+        <ul>
+          <li>
+            <strong>OpenStreetMap tiles:</strong> When viewing the interactive map, the app requests map tiles
+            from <code>tile.openstreetmap.org</code> over HTTPS. These requests include the tile coordinates
+            (<code>z/x/y</code>), your IP address, and the static <code>User-Agent</code> header
+            (<code>JWAAMAA (Android; com.jwaamaa.app)</code>).
+          </li>
+          <li>
+            <strong>Google Maps (external hand-off):</strong> Only when you explicitly tap to open a mosque in
+            an external maps application does JWAAMAA pass the mosque's coordinates to Google Maps or your browser.
+          </li>
+        </ul>
+
+        <h2 id="sdks">5. Advertising, Analytics &amp; Crash Reporting</h2>
+        <p>
+          The current release (<code>1.0.0+1</code>) does not include any advertising, analytics, or
+          crash-reporting SDKs.
+        </p>
+
+        <h2 id="backup">6. Android Backup &amp; Data Deletion</h2>
+        <p>
+          Android backup is explicitly disabled in the current configuration
+          (<code>android:allowBackup="false"</code>, with <code>backup_rules.xml</code> and
+          <code>data_extraction_rules.xml</code> excluding all data domains from standard Android Auto Backup
+          and device-to-device transfer). Because data is stored only on your device, uninstalling the app
+          or changing devices may permanently delete your local prayer records, favorites, and preferences.
+        </p>
+        <p>
+          You can delete all local JWAAMAA data at any time by clearing the app's storage in Android Settings
+          or uninstalling the application.
+        </p>
+
+        <h2 id="contact">7. Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy, please contact:<br>
+          <strong>Mohamed Mohammedi</strong><br>
+          Email: <a href="mailto:mohammedi.mohamed.85@gmail.com">mohammedi.mohamed.85@gmail.com</a>
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Mohamed Mohammedi &mdash; JWAAMAA (جوامع)
+  </footer>
+</body>
+</html>
